@@ -1,1 +1,1 @@
-g++ main.cc -o main
+g++ main.cc -o exe
